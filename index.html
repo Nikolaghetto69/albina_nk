@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Нижнекамск — Исторический маршрут</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">Нижне<span>камск</span></div>
+      <div class="nav-menu">
+        <a href="#route" class="nav-link">Маршрут</a>
+        <a href="#places" class="nav-link">Локации</a>
+        <a href="#gallery" class="nav-link">Галерея</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1565620884524-69de8e8a2e4b?w=1920" alt="Нижнекамск" class="hero-image">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-in">Туристический маршрут</div>
+      <h1 class="hero-title animate-fade-in-up">
+        Исследуй историю<br>
+        <span class="gradient-text">Нижнекамска</span>
+      </h1>
+      <p class="hero-subtitle animate-fade-in-up delay-1">
+        6 уникальных локаций от первого дома до природных красот Красного Ключа
+      </p>
+      <div class="hero-buttons animate-fade-in-up delay-2">
+        <a href="#route" class="btn btn-primary">
+          <span>Смотреть маршрут</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12l7 7 7-7"/>
+          </svg>
+        </a>
+        <a href="#places" class="btn btn-secondary">Узнать больше</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <span>Листайте вниз</span>
+    </div>
+  </section>
+
+  <!-- ===== ROUTE OVERVIEW ===== -->
+  <section class="route-section" id="route">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Маршрут</span>
+        <h2>Путь по городу</h2>
+        <p>Оптимальный маршрут без возвратов — 8 км за 3-4 часа</p>
+      </div>
+
+      <div class="route-timeline">
+        <div class="timeline-item" data-animate>
+          <div class="timeline-marker">1</div>
+          <div class="timeline-content">
+            <img src="https://static-pano.maps.yandex.ru/v1/?panoid=1382846640_674584868_23_1749281263&size=500%2C240&azimuth=-120&tilt=10&api_key=maps&signature=zBr32TCzm7IRjdkv2pW3c4pgY-YvQamIA-GRBtTuE9M=" 
+                 alt="Первый дом" 
+                 class="timeline-image"
+                 onerror="this.src='https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400'">
+            <div class="timeline-info">
+              <h3>Первый жилой дом</h3>
+              <p>проспект Строителей, 5</p>
+              <span class="timeline-year">1963</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-line" data-animate></div>
+
+        <div class="timeline-item reverse" data-animate>
+          <div class="timeline-marker">2</div>
+          <div class="timeline-content">
+            <img src="https://superfan.ru/upload/iblock/901/fne7waj7qjxvwgk1mj2m4vtynv3arsao.jpg" 
+                 alt="Стадион" 
+                 class="timeline-image"
+                 onerror="this.src='https://via.placeholder.com/400x300'">
+            <div class="timeline-info">
+              <h3>Стадион «Нефтехимик»</h3>
+              <p>Студенческая улица, 5А</p>
+              <span class="timeline-year">1978</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-line" data-animate></div>
+
+        <div class="timeline-item" data-animate>
+          <div class="timeline-marker">3</div>
+          <div class="timeline-content">
+            <img src="https://ntr-24.ru/uploads/posts/2024-09/539599e3c3_skulpturnaja-kompozicija-my-znali-gorod-budet-7.webp" 
+                 alt="Памятник" 
+                 class="timeline-image"
+                 onerror="this.src='https://via.placeholder.com/400x300'">
+            <div class="timeline-info">
+              <h3>Памятник строителям</h3>
+              <p>проспект Строителей</p>
+              <span class="timeline-year">2021</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-line" data-animate></div>
+
+        <div class="timeline-item reverse" data-animate>
+          <div class="timeline-marker">4</div>
+          <div class="timeline-content">
+            <img src="https://avatars.mds.yandex.net/get-altay/11622009/2a0000018f72119f3f2d9255620b84e5de57/L_height" 
+                 alt="Музей" 
+                 class="timeline-image"
+                 onerror="this.src='https://via.placeholder.com/400x300'">
+            <div class="timeline-info">
+              <h3>Краеведческий музей</h3>
+              <p>проспект Строителей, 14</p>
+              <span class="timeline-year">1976</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-line" data-animate></div>
+
+        <div class="timeline-item" data-animate>
+          <div class="timeline-marker">5</div>
+          <div class="timeline-content">
+            <img src="https://avatars.mds.yandex.net/get-altay/13609869/2a000001925d36fefd06fa7766de6e07c565/L_height" 
+                 alt="Площадь" 
+                 class="timeline-image"
+                 onerror="this.src='https://via.placeholder.com/400x300'">
+            <div class="timeline-info">
+              <h3>Площадь Лемаева</h3>
+              <p>Центр города</p>
+              <span class="timeline-year">Сквер</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-line" data-animate></div>
+
+        <div class="timeline-item reverse" data-animate>
+          <div class="timeline-marker">6</div>
+          <div class="timeline-content">
+            <img src="https://avatars.mds.yandex.net/get-altay/11400692/2a000001900acfe1d3777eae51c4c379385d/orig?w=400" 
+                 alt="Красный ключ" 
+                 class="timeline-image"
+                 onerror="this.src='https://via.placeholder.com/400x300'">
+            <div class="timeline-info">
+              <h3>Красный Ключ</h3>
+              <p>Посёлок Красный Ключ</p>
+              <span class="timeline-year">Природа</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLACES DETAILED ===== -->
+  <section class="places-section" id="places">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Локации</span>
+        <h2>Достопримечательности</h2>
+        <p>Подробно о каждой точке маршрута</p>
+      </div>
+
+      <!-- Place 1 -->
+      <div class="place-card" data-animate>
+        <div class="place-grid">
+          <div class="place-images">
+            <div class="image-main">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2OGuM_mDIyqR4-BF5RLFw8ckYbQl1MW5fyA&s" 
+                   alt="Первый дом"
+                   onerror="this.src='https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800'">
+            </div>
+            <div class="image-gallery">
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400" alt="Дом 2">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400" alt="Дом 3">
+            </div>
+          </div>
+          <div class="place-info">
+            <span class="place-number">01</span>
+            <span class="place-year">1963 год</span>
+            <h2>Первый жилой дом Нижнекамска</h2>
+            <p class="place-address">📍 проспект Строителей, 5</p>
+            <p class="place-text">
+              Четырехэтажный кирпичный дом стал первым жилым зданием будущего города. 
+              Именно здесь начали селиться первостроители Нижнекамского нефтехимического комбината.
+            </p>
+            <p class="place-text">
+              Дом был построен в 1963 году — через три года после того, как 25 декабря 1960 года 
+              геологи-комсомольцы забили первый колышек на месте будущего города.
+            </p>
+            <div class="place-features">
+              <div class="feature">
+                <span class="feature-icon">🏗️</span>
+                <span>4 этажа, 4 подъезда</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">📐</span>
+                <span>Площадь 3434 м²</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🧱</span>
+                <span>Панельная конструкция</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Place 2 -->
+      <div class="place-card reverse" data-animate>
+        <div class="place-grid">
+          <div class="place-images">
+            <div class="image-main">
+              <img src="https://api.bil24.pro/image?type=venue&id=1255&hash=l6dnz1rltbg5ho8yrvhb7thn4" 
+                   alt="Стадион Нефтехимик"
+                   onerror="this.src='https://images.unsplash.com/photo-1577223625816-7546f13df25d?w=800'">
+            </div>
+            <div class="image-gallery">
+              <img src="https://images.unsplash.com/photo-1522778119026-d647f0565c6a?w=400" alt="Стадион 2">
+              <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=400" alt="Стадион 3">
+            </div>
+          </div>
+          <div class="place-info">
+            <span class="place-number">02</span>
+            <span class="place-year">1978 год</span>
+            <h2>Стадион «Нефтехимик»</h2>
+            <p class="place-address">📍 Студенческая улица, 5А</p>
+            <p class="place-text">
+              Домашняя арена футбольного клуба «Нефтехимик». В 2019-2020 годах проведена 
+              масштабная реконструкция с современными трибунами и искусственным полем.
+            </p>
+            <p class="place-text">
+              Вместимость — 3060 зрителей. Рекорд посещаемости — 10 000 зрителей в 1993 году 
+              на матче Кубка России со «Спартаком».
+            </p>
+            <div class="place-features">
+              <div class="feature">
+                <span class="feature-icon">👥</span>
+                <span>3060 мест</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🌱</span>
+                <span>Искусственное поле</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">💡</span>
+                <span>Современное освещение</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Place 3 -->
+      <div class="place-card" data-animate>
+        <div class="place-grid">
+          <div class="place-images">
+            <div class="image-main">
+              <img src="https://ntr-24.ru/uploads/posts/2024-09/aa11de8d40_skulpturnaja-kompozicija-my-znali-gorod-budet-4.webp" 
+                   alt="Памятник строителям"
+                   onerror="this.src='https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?w=800'">
+            </div>
+            <div class="image-gallery">
+              <img src="https://images.unsplash.com/photo-1549877452-9c387954fbc2?w=400" alt="Памятник 2">
+              <img src="https://images.unsplash.com/photo-1599940824399-b87987ce0799?w=400" alt="Памятник 3">
+            </div>
+          </div>
+          <div class="place-info">
+            <span class="place-number">03</span>
+            <span class="place-year">2021 год</span>
+            <h2>Памятник строителям города</h2>
+            <p class="place-address">📍 проспект Строителей, возле школы №1</p>
+            <p class="place-text">
+              Бронзовая скульптурная композиция «Мы знали — город будет!» установлена к 
+              55-летию Нижнекамска. Включает 9 фигур первостроителей.
+            </p>
+            <p class="place-text">
+              Образы созданы на основе реальных фотографий 1957 года. Рядом — скульптура 
+              «Серп и молот» и доска почёта.
+            </p>
+            <div class="place-features">
+              <div class="feature">
+                <span class="feature-icon">🎨</span>
+                <span>Скульптор: Артур Давыдов</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">👷</span>
+                <span>9 бронзовых фигур</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">📸</span>
+                <span>Архивные фото</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Place 4 -->
+      <div class="place-card reverse" data-animate>
+        <div class="place-grid">
+          <div class="place-images">
+            <div class="image-main">
+              <img src="https://avatars.mds.yandex.net/get-altay/16920891/2a00000199d6dbe31153030ccad3b80018a4/L_height" 
+                   alt="Краеведческий музей"
+                   onerror="this.src='https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?w=800'">
+            </div>
+            <div class="image-gallery">
+              <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?w=400" alt="Музей 2">
+              <img src="https://images.unsplash.com/photo-1503919545889-aef6d240c3ed?w=400" alt="Музей 3">
+            </div>
+          </div>
+          <div class="place-info">
+            <span class="place-number">04</span>
+            <span class="place-year">1976 год</span>
+            <h2>Краеведческий музей</h2>
+            <p class="place-address">📍 проспект Строителей, 14</p>
+            <p class="place-text">
+              Открыт 22 сентября 1976 года к 10-летию города. Фонды насчитывают более 
+              24 000 единиц хранения.
+            </p>
+            <p class="place-text">
+              Экспозиции: археология Волжской Булгарии, «Нижнекамская старина», 
+              ретрогостиная с купеческим бытом XIX века, зал боевой славы.
+            </p>
+            <div class="place-features">
+              <div class="feature">
+                <span class="feature-icon">📚</span>
+                <span>24 000+ экспонатов</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🎭</span>
+                <span>Художественный зал</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🦴</span>
+                <span>Археология</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Place 5 -->
+      <div class="place-card" data-animate>
+        <div class="place-grid">
+          <div class="place-images">
+            <div class="image-main">
+              <img src="https://i.archi.ru/i/650/311313.jpg" 
+                   alt="Площадь Лемаева"
+                   onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800'">
+            </div>
+            <div class="image-gallery">
+              <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400" alt="Площадь 2">
+              <img src="https://images.unsplash.com/photo-1494336934272-f0efcedfc8d7?w=400" alt="Площадь 3">
+            </div>
+          </div>
+          <div class="place-info">
+            <span class="place-number">05</span>
+            <span class="place-year">Центр города</span>
+            <h2>Площадь Лемаева</h2>
+            <p class="place-address">📍 площадь Лемаева</p>
+            <p class="place-text">
+              Сквер имени Николая Васильевича Лемаева — основателя города. Популярное 
+              место отдыха с современным благоустройством.
+            </p>
+            <p class="place-text">
+              Здесь проходят городские мероприятия и праздники. Зеленые аллеи, фонтаны, 
+              скамейки — идеальное место для прогулок.
+            </p>
+            <div class="place-features">
+              <div class="feature">
+                <span class="feature-icon">🌲</span>
+                <span>Зеленые аллеи</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">⛲</span>
+                <span>Фонтаны</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🎪</span>
+                <span>Городские события</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Place 6 -->
+      <div class="place-card reverse highlight" data-animate>
+        <div class="place-grid">
+          <div class="place-images">
+            <div class="image-main">
+              <img src="https://diary-culture.ru/images/photos/medium/map1413-5.jpg" 
+                   alt="Красный ключ"
+                   onerror="this.src='https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800'">
+            </div>
+            <div class="image-gallery">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400" alt="Ключ 2">
+              <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=400" alt="Ключ 3">
+            </div>
+          </div>
+          <div class="place-info">
+            <span class="place-number">06</span>
+            <span class="place-year">Природный парк</span>
+            <h2>Красный Ключ (Кызыл чишмэ)</h2>
+            <p class="place-address">📍 Посёлок Красный Ключ</p>
+            <p class="place-text">
+              Живописный парк с родниками и набережной на берегу Камы, в 10 минутах от 
+              центра. Посёлок давно стал частью города.
+            </p>
+            <p class="place-text">
+              Красивая пристань, благоустроенная набережная, зеленые аллеи и природные 
+              источники. По легенде, ключ стал святым много веков назад.
+            </p>
+            <div class="place-features">
+              <div class="feature">
+                <span class="feature-icon">💧</span>
+                <span>Природные родники</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🌊</span>
+                <span>Набережная Камы</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🌳</span>
+                <span>Зеленый парк</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Галерея</span>
+        <h2>Фотографии маршрута</h2>
+        <p>Моменты из жизни города</p>
+      </div>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item" data-animate>
+          <img src="https://gorodarus.ru/images/niznekamsk/nignekamskmain.jpg" alt="Город 1">
+        </div>
+        <div class="gallery-item" data-animate>
+          <img src="https://cdn.ruwiki.ru/commonswiki/files/c/c8/Nizhnekamsk._Kama_River_P6263326_2575.jpg" alt="Город 2">
+        </div>
+        <div class="gallery-item" data-animate>
+          <img src="https://openarium.ru/foto/70ckF7vuVlScZY.jpg" alt="Город 3">
+        </div>
+        <div class="gallery-item" data-animate>
+          <img src="https://avatars.mds.yandex.net/get-altay/13203115/2a0000018f451e12e2f2259d98b568adda02/L_height" alt="Город 4">
+        </div>
+        <div class="gallery-item" data-animate>
+          <img src="https://ntr-24.ru/uploads/posts/2024-07/a6e669f5fb_skver-lemaeva-vecher-pogoda-priroda-gorod-3.webp" alt="Город 5">
+        </div>
+        <div class="gallery-item" data-animate>
+          <img src="https://static.tildacdn.com/tild3161-6566-4431-a230-373735393862/_DSC8364_Fotor.jpg" alt="Город 6">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Нижне<span>камск</span></h3>
+          <p>Исторический туристический маршрут</p>
+        </div>
+        <div class="footer-info">
+          <div class="info-item">
+            <strong>Протяженность</strong>
+            <span>~8 км</span>
+          </div>
+          <div class="info-item">
+            <strong>Время</strong>
+            <span>3-4 часа</span>
+          </div>
+          <div class="info-item">
+            <strong>Точек</strong>
+            <span>6 локаций</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Туристический маршрут Нижнекамск</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
